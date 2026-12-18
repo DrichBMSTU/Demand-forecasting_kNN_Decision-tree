@@ -1,6 +1,6 @@
 # Forecasting hourly bike rentals for BikeSouth
 
-[English notebook](Sprint_14_proj.ipynb) · [Russian original](Sprint_14_proj.ru.ipynb) · [Project brief in Russian](Project_explanation.md)
+[English notebook](Sprint_14_proj.ipynb) · [Original Russian notebook](Sprint_14_proj.ru.ipynb) · [Russian README](README.ru.md) · [Project brief in Russian](Project_explanation.md)
 
 How many bikes will customers rent in a given hour? A warm evening after rain and a dry afternoon can have the same air temperature but very different demand. This project tests whether k-nearest neighbors or a decision tree can capture those differences better than BikeSouth's linear model.
 
